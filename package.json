@@ -1,0 +1,26 @@
+{
+  "name": "dreamgoat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DreamGoat - AI-Powered Story Generation for Children",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "keywords": [
+    "storytelling",
+    "ai",
+    "children",
+    "education"
+  ],
+  "author": "DreamGoat",
+  "license": "PRIVATE"
+}

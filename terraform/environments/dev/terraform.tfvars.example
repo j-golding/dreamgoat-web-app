@@ -1,0 +1,14 @@
+# Copy this file to terraform.tfvars and fill in your values
+# terraform.tfvars is gitignored for security
+
+aws_region = "us-east-1"
+environment = "dev"
+
+# Get these from Google Cloud Console
+# https://console.cloud.google.com/apis/credentials
+google_client_id     = "YOUR_GOOGLE_CLIENT_ID"
+google_client_secret = "YOUR_GOOGLE_CLIENT_SECRET"
+
+# Update these URLs based on your local dev setup
+callback_urls = ["http://localhost:5173/auth/callback"]
+logout_urls   = ["http://localhost:5173"]
